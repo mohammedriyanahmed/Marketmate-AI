@@ -1,0 +1,177 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #FAF9F6;
+    color: #121316;
+  }
+}
+
+/* Text style presets applied on root wrapper */
+.text-preset-editorial {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+.text-preset-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+.text-preset-bold {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  letter-spacing: -0.01em;
+}
+.text-preset-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Dark mode global surface harmonization using true #121316 obsidian dark */
+.dark {
+  color-scheme: dark;
+}
+
+.dark .bg-white:not(.bill-paper-surface):not(.sample-preview-card),
+.dark .bg-white\/75,
+.dark .bg-white\/80,
+.dark .bg-white\/85,
+.dark .bg-white\/90,
+.dark .bg-white\/95,
+.dark .bg-\[\#FAF9F6\],
+.dark .bg-\[\#FAF9F6\]\/70,
+.dark .bg-\[\#FAF9F6\]\/85,
+.dark .bg-\[\#FAF9F6\]\/90,
+.dark .bg-\[\#FAF9F6\]\/95 {
+  background-color: rgba(18, 19, 22, 0.94) !important;
+  color: #ffffff !important;
+}
+
+.dark .bill-paper-surface,
+.dark .sample-preview-card {
+  background-color: #ffffff !important;
+  color: #121316 !important;
+}
+
+.dark .bill-paper-surface .text-\[\#121316\],
+.dark .sample-preview-card .text-\[\#121316\] {
+  color: #121316 !important;
+}
+
+.dark .bill-paper-surface .text-slate-600,
+.dark .bill-paper-surface .text-slate-500 {
+  color: #475569 !important;
+}
+
+.dark .bg-\[\#F3E8FF\]\/65,
+.dark .bg-\[\#F3E8FF\]\/70,
+.dark .bg-\[\#F3E8FF\]\/75,
+.dark .bg-\[\#F3E8FF\]\/80,
+.dark .bg-\[\#F3E8FF\]\/90,
+.dark .bg-\[\#ECFDF5\]\/65,
+.dark .bg-\[\#ECFDF5\]\/75,
+.dark .bg-\[\#ECFDF5\]\/80,
+.dark .bg-\[\#ECFDF5\]\/85,
+.dark .bg-\[\#ECFDF5\]\/90,
+.dark .bg-\[\#FFF1F2\]\/75,
+.dark .bg-\[\#FFF1F2\]\/80,
+.dark .bg-\[\#FFF1F2\]\/85,
+.dark .bg-\[\#FFF1F2\]\/90,
+.dark .bg-\[\#FEFCE8\]\/80,
+.dark .bg-\[\#FEFCE8\]\/85,
+.dark .bg-\[\#FEFCE8\]\/90,
+.dark .bg-\[\#E0F2FE\]\/45,
+.dark .bg-\[\#E0F2FE\]\/55,
+.dark .bg-\[\#E0F2FE\]\/65,
+.dark .bg-\[\#E0F2FE\]\/70,
+.dark .bg-\[\#E0F2FE\]\/80,
+.dark .bg-\[\#E0F2FE\]\/85,
+.dark .bg-\[\#E0F2FE\]\/90 {
+  background-color: rgba(18, 19, 22, 0.92) !important;
+  color: #ffffff;
+}
+
+.dark .border-\[\#E2E8F0\],
+.dark .border-\[\#E2E8F0\]\/70,
+.dark .border-\[\#E2E8F0\]\/80 {
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+.dark .text-\[\#121316\] {
+  color: #ffffff !important;
+}
+
+.dark .bg-\[\#BAE6FD\],
+.dark .bg-\[\#BAE6FD\] *,
+.dark .bg-\[\#E0F2FE\],
+.dark .bg-\[\#E0F2FE\] *,
+.dark .bg-\[\#ECFDF5\],
+.dark .bg-\[\#ECFDF5\] *,
+.dark .bg-\[\#F3E8FF\],
+.dark .bg-\[\#F3E8FF\] *,
+.dark .bg-\[\#FEFCE8\],
+.dark .bg-\[\#FEFCE8\] *,
+.dark .bg-\[\#FFF1F2\],
+.dark .bg-\[\#FFF1F2\] * {
+  color: #121316 !important;
+}
+
+.dark .text-slate-800,
+.dark .text-slate-700,
+.dark .text-slate-600 {
+  color: #cbd5e1 !important;
+}
+
+.dark .text-slate-500 {
+  color: #94a3b8 !important;
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #0b0c0f !important;
+  color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.16) !important;
+}
+
+/* Visual style preset modifiers */
+.visual-style-minimal article,
+.visual-style-minimal section {
+  backdrop-filter: none !important;
+}
+.visual-style-outline article {
+  border-width: 2px !important;
+}
+.visual-style-neon article {
+  box-shadow: 0 0 20px rgba(125, 211, 252, 0.22) !important;
+}
+.dark .visual-style-neon article {
+  box-shadow: 0 0 22px rgba(56, 189, 248, 0.28) !important;
+}
+
+@keyframes orbFloatSlow {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -14px, 0) scale(1.04);
+  }
+}
+
+@keyframes orbFloatReverse {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-16px, 16px, 0) scale(1.05);
+  }
+}
+
+.animate-orb-slow {
+  animation: orbFloatSlow 14s ease-in-out infinite;
+}
+
+.animate-orb-reverse {
+  animation: orbFloatReverse 18s ease-in-out infinite;
+}
